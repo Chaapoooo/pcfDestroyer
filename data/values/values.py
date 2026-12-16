@@ -1,6 +1,6 @@
 import torch
 
-x = torch.tensor([ #
+x = torch.tensor([
     [1, 0, 0], # PIERRE
     [0, 1, 0], # FEUILLE
     [0, 0, 1]  # CISEAUX
